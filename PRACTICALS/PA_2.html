@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Gallery</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f5fa;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border: 3px solid #315c85;
+            border-radius: 15px;
+        }
+
+        header {
+            background: #102f55;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        .description {
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .item {
+            border: 2px solid #c5d9ed;
+            border-radius: 10px;
+            padding: 5px;
+            box-shadow: 0 2px 5px #ccc;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .item:hover {
+            transform: scale(1.05);
+        }
+
+        .item p {
+            padding: 5px;
+            font-weight: bold;
+            color: #173b60;
+        }
+
+        footer {
+            text-align: center;
+            background: #102f55;
+            color: white;
+            padding: 15px;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Nature Gallery</h1>
+        </header>
+
+        <p class="description">
+            Explore the beauty of nature through our image gallery.
+        </p>
+
+        <div class="gallery">
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Mountains">
+                <p>Mountains</p>
+            </div>
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1557456170-0cf4f4d0d362?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Lake">
+                <p>Lake</p>
+            </div>
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1791015764439-d505282b7deb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Forest">
+                <p>Forest</p>
+            </div>
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1503803548695-c2a7b4a5b875?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Sunset">
+                <p>Sunset</p>
+            </div>
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1786213441935-16b5e76ed4a7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Flowers">
+                <p>Flowers</p>
+            </div>
+
+            <div class="item">
+                <img src="https://plus.unsplash.com/premium_photo-1669740462478-135db9b990ea?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Wildlife">
+                <p>Wildlife</p>
+            </div>
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1519852476561-ec618b0183ba?q=80&w=1456&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="River">
+                <p>River</p>
+            </div>
+
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1512273222628-4daea6e55abb?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Snow Peaks">
+                <p>Snow Peaks</p>
+            </div>
+        </div>
+            <hr>
+            <h5>Name: Piyush Kumar Singh</h5>
+            <h5>Admission No.: 2026B01010138</h5>
+
+</body>
+</html>
